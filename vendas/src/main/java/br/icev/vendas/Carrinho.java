@@ -43,6 +43,10 @@ public class Carrinho {
     }
 
     public int getTotalItens() {
-        return itens.size();
+        int totalQuantidade = 0;
+        for (int quantidade : itens.values()) {
+            totalQuantidade += quantidade;
+        }
+        return totalQuantidade;
     }
 }

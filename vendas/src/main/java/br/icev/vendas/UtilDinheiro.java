@@ -5,7 +5,11 @@ import java.math.RoundingMode;
 
 public final class UtilDinheiro {
     private UtilDinheiro() {}
+
     public static BigDecimal arredondar2(BigDecimal valor) {
-        throw new UnsupportedOperationException("TODO");
+        if (valor == null) {
+            return null; // ou lançar NPE, depende do teste ( posso conferir )
+        }
+        return valor.setScale(2, RoundingMode.HALF_EVEN);
     }
 }

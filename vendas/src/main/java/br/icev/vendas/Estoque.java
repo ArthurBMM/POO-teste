@@ -15,7 +15,7 @@ public class Estoque {
         if(quantidade <=0){
             throw new QuantidadeInvalidaException("Quantidade deve ser maior que zero");
         }
-        int quantidadeAtual = estoque.getOrDefault(quantidade, 0);
+        int quantidadeAtual = estoque.getOrDefault(codigo, 0);
         estoque.put(codigo,quantidadeAtual + quantidade);
     }
 
